@@ -1,0 +1,126 @@
+@import url("card.css");
+@import url("banner.css");
+@import url("button.css");
+
+body {
+    font-family: "Helvetica";
+    font-size: 18px;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1, h2, h3 {
+    font-family: "Helvetica", sans-serif;
+    font-weight: bold;
+    text-weight: lighter;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    line-height: 1.6;
+    color: #333;
+    text-align: center;
+    text-weight: lighter;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#skills {
+    padding: 40px 0;
+    background-color: #f9f9f9;
+}
+
+#skills h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.skill-box {
+    padding: 30px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    background-color: white;
+    text-align: center;
+    margin: 0px 15px;
+}
+
+.skill-box h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.skill-box p {
+    font-size: 14px;
+    margin: 0px;
+    color: #666;
+}
+
+#contact {
+    padding: 40px 0;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.contact-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#projects {
+    padding: 40px 0;
+}
+
+#projects h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+footer {
+    background-color: #2D3E50;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+footer p {
+    margin: 0px;
+    color: white;
+}
+
+.container {
+    max-width: 1200px; 
+    margin: 0 auto;    
+    padding: 0 20px;   
+}
+
+
